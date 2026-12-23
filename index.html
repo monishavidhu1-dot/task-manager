@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+    <title>My Task Manager</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>My Task Manager</h1>
+
+
+    <p>Manage Your Daily Tasks</p>
+
+
+    <div class="input-box">
+
+
+        <input type="text" id="task" placeholder="Enter your task">
+
+
+        <button onclick="addTask()">Add Task</button>
+
+
+    </div>
+
+
+    <div class="summary">
+
+
+        <h3>Total: <span id="total">0</span></h3>
+
+
+        <h3>Completed: <span id="completed">0</span></h3>
+
+
+        <h3>Pending: <span id="pending">0</span></h3>
+
+
+    </div>
+
+
+    <h2>My Tasks</h2>
+
+
+    <ul id="taskList"></ul>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
+
